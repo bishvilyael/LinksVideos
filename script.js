@@ -1,6 +1,6 @@
 const links = [
   {
-    title: "מפה מצטברת -  5885 נקודות",
+    title: "מפה מצטברת -  6162 נקודות",
     url: "https://bishvilyael.github.io/Map_Full/",
   },
   {
